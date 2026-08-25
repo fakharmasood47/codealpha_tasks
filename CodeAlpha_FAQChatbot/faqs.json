@@ -1,0 +1,50 @@
+[
+  {
+    "question": "What is CodeAlpha?",
+    "answer": "CodeAlpha is a software development company that runs internship programs in fields like Artificial Intelligence, Web Development, and Data Science, giving students hands-on project experience."
+  },
+  {
+    "question": "How long does the internship last?",
+    "answer": "The internship duration is mentioned in your offer letter, and typically runs for about 4 weeks, though this can vary by batch."
+  },
+  {
+    "question": "How many tasks do I need to complete?",
+    "answer": "You need to complete a minimum of 2 or 3 tasks from your domain's task list to be eligible for the completion certificate."
+  },
+  {
+    "question": "Where do I submit my completed tasks?",
+    "answer": "You submit completed tasks through the Submission Form shared in your respective WhatsApp group. Follow the instructions on the form carefully."
+  },
+  {
+    "question": "Do I need to post my project on LinkedIn?",
+    "answer": "Yes, you should share your internship status on LinkedIn tagging @CodeAlpha, and also post a video explanation of your project with a link to your GitHub repository."
+  },
+  {
+    "question": "What should I name my GitHub repository?",
+    "answer": "Name your repository in the format CodeAlpha_ProjectName, for example CodeAlpha_FAQChatbot."
+  },
+  {
+    "question": "Will I get a certificate?",
+    "answer": "Yes, upon successfully completing the minimum required number of tasks, you will receive a QR-verified Completion Certificate along with a unique certificate ID."
+  },
+  {
+    "question": "What happens if I only complete one task?",
+    "answer": "Completing only one task is considered incomplete, and a certificate will not be issued in that case. You must complete at least 2 or 3 tasks."
+  },
+  {
+    "question": "Is there a letter of recommendation?",
+    "answer": "A Letter of Recommendation is provided based on your performance during the internship."
+  },
+  {
+    "question": "How can I contact CodeAlpha for support?",
+    "answer": "You can reach CodeAlpha via WhatsApp at +91 9336576683, or by email at services@codealpha.tech or services.codealpha@gmail.com."
+  },
+  {
+    "question": "Is the internship paid?",
+    "answer": "This internship is offered as an unpaid, experience-based program focused on skill building, certification, and portfolio projects rather than a paid stipend."
+  },
+  {
+    "question": "Can I get a job after the internship?",
+    "answer": "CodeAlpha offers job opportunities and placement support to interns who perform well, along with resume building support."
+  }
+]
